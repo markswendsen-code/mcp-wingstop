@@ -1,0 +1,45 @@
+{
+  "mcpName": "io.github.markswendsen-code/mcp-wingstop",
+  "version": "0.1.0",
+  "displayName": "Wingstop MCP Connector",
+  "description": "Find Wingstop locations, browse the wing menu, manage your order, apply coupons, check out, and view Wing Club rewards.",
+  "icon": "https://www.wingstop.com/favicon.ico",
+  "homepage": "https://github.com/markswendsen-code/mcp-wingstop",
+  "runtime": "node",
+  "command": "node",
+  "args": ["dist/index.js"],
+  "tools": [
+    {
+      "name": "find_locations",
+      "description": "Find nearby Wingstop restaurant locations by address, city, or zip code"
+    },
+    {
+      "name": "get_menu",
+      "description": "Browse the Wingstop menu by category (wings, tenders, sides, drinks, combos)"
+    },
+    {
+      "name": "create_order",
+      "description": "Create a new order at a selected Wingstop location for pickup or delivery"
+    },
+    {
+      "name": "add_item",
+      "description": "Add a menu item to the current order with flavor and quantity"
+    },
+    {
+      "name": "remove_item",
+      "description": "Remove an item from the current order"
+    },
+    {
+      "name": "apply_coupon",
+      "description": "Apply a coupon or promo code to the current order"
+    },
+    {
+      "name": "checkout",
+      "description": "Review and submit the current order for pickup or delivery"
+    },
+    {
+      "name": "get_rewards",
+      "description": "Check Wing Club rewards points, tier, and available offers"
+    }
+  ]
+}
